@@ -41,7 +41,7 @@ def initialize():
             id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER NOT NULL,
             filename TEXT NOT NULL, extracted_text TEXT NOT NULL, uploaded_at TEXT NOT NULL,
             FOREIGN KEY(user_id) REFERENCES users(id))""")
-
+initialize()
 def login_required(fn):
     @wraps(fn)
     def wrapped(*args, **kwargs):
